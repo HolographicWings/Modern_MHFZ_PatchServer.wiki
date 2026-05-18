@@ -152,6 +152,7 @@ Example:
   "LatestVersion": "English",
   "Enabled": true,
   "Mandatory": false,
+  "Multiple": false,
   "PackageVersions": [
     {
       "Name": "English",
@@ -181,7 +182,10 @@ Expected endpoints:
 /packages/LanguagePack/French/...
 ```
 
-LatestVersion can also be used as Default package, it will serves the url `/packages/<PackageName>/latest/`.
+`LatestVersion` can also be used as Default package, it will serves the url `/packages/<PackageName>/latest/`.
+`Enabled = false` will hide the package from the webserver endpoints.
+`Mandatory = true` will tell the launcher that at least one version of this package must be used, and will select the version corresponding to LatestVersion by default.
+`Multiple = true` will tell the launcher if it can select several packages at the time, or only one.
 
 Example urls:
 
