@@ -144,7 +144,52 @@ This makes later startups faster when most files have not changed, but will miss
 Exposes optional or mandatory groups of files separately from the base package.
 Use them for language packs, HD files, optional fixes, test branches, or any other launcher-controlled file group.
 
-(Not written yet)
+Example:
+```json
+{
+  "Name": "LanguagePack",
+  "Description": "Optional language files",
+  "LatestVersion": "English",
+  "Enabled": true,
+  "Mandatory": false,
+  "PackageVersions": [
+    {
+      "Name": "English",
+      "Folder": "en",
+      "Enabled": true
+    },
+    {
+      "Name": "French",
+      "Folder": "fr",
+      "Enabled": true
+    }
+  ]
+}
+```
+
+Expected folders:
+
+```text
+Game/LanguagePack/en/
+Game/LanguagePack/fr/
+```
+
+Expected endpoints:
+
+```text
+/packages/LanguagePack/English/...
+/packages/LanguagePack/French/...
+```
+
+LatestVersion can also be used as Default package, it will serves the url `/packages/<PackageName>/latest/`.
+
+Example urls:
+
+```text
+/packages/EnglishPatch/v1.0/check
+/packages/EnglishPatch/latest/mhfdat.bin
+/packages/ConsoleGlyphs/PS/mhf.bin
+```
 
 ## WebServer
 
