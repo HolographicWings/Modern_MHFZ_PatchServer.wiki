@@ -146,26 +146,28 @@ Use them for language packs, HD files, optional fixes, test branches, or any oth
 
 Example:
 ```json
-{
-  "Name": "LanguagePack",
-  "Description": "Optional language files",
-  "LatestVersion": "English",
-  "Enabled": true,
-  "Mandatory": false,
-  "Multiple": false,
-  "PackageVersions": [
-    {
-      "Name": "English",
-      "Folder": "en",
-      "Enabled": true
-    },
-    {
-      "Name": "French",
-      "Folder": "fr",
-      "Enabled": true
-    }
-  ]
-}
+"GamePackages": [
+  {
+    "Name": "LanguagePack",
+    "Description": "Optional language files",
+    "LatestVersion": "English",
+    "Enabled": true,
+    "Mandatory": false,
+    "Multiple": false,
+    "PackageVersions": [
+      {
+        "Name": "English",
+        "Folder": "en",
+        "Enabled": true
+      },
+      {
+        "Name": "French",
+        "Folder": "fr",
+        "Enabled": true
+      }
+    ]
+  }
+]
 ```
 
 Expected folders:
