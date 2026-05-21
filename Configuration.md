@@ -21,6 +21,7 @@ Example of Minimal configuration:
     "BasePackageVersion": "v1.0",
     "ChecksumThreads": 4,
     "ChecksumCache": true,
+    "ForceUpdate": false,
     "GamePackages": []
   },
   "WebServer": {
@@ -56,6 +57,7 @@ Example:
     "BasePackageVersion": "v1.0",
     "ChecksumThreads": 4,
     "ChecksumCache": true,
+    "ForceUpdate": false,
     "GamePackages": []
   }
 }
@@ -135,6 +137,14 @@ Enables reuse/caching of previously calculated file information, based on last e
 
 ```json
 "ChecksumCache": true
+```
+
+### ForceUpdate
+
+Forces the launcher to verify file's integrity at every start.
+
+```json
+"ForceUpdate": false
 ```
 
 This makes later startups faster when most files have not changed, but will miss a change if the file size and last edit haven't changed.
