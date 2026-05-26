@@ -400,7 +400,7 @@ Useful during setup. Disable it for normal public operation.
 
 ### PuTTYMode
 
-Adjusts console output colors for PuTTY compatibility (Only revelant for Debug).
+Adjusts console output colors for PuTTY compatibility (Only revelant when Debug is true).
 
 ```json
 "PuTTYMode": false
